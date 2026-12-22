@@ -1,0 +1,13 @@
+name: envdata
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - git
+  - jupyterlab
+  - pandas
+  - matplotlib
+  - xarray
+  - netcdf4
+  - requests
+
